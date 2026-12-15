@@ -123,6 +123,20 @@ body {
 .btn .txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
 .btn small { font-weight: 400; color: var(--muted); font-size: 12px; direction: ltr; text-align: right; }
 
+.triple { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+
+.btn.loc {
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.btn.loc .txt { align-items: center; }
+.btn.loc small { direction: rtl; text-align: center; }
+
 .btn.outlined { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
 
 .phone {
