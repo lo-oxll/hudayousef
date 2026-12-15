@@ -128,19 +128,21 @@ body {
 .btn.loc {
   flex-direction: column;
   justify-content: center;
-  gap: 6px;
+  gap: 2px;
+  height: 60px;
   min-height: 0;
-  padding: 8px 4px;
+  padding: 4px;
   text-align: center;
   font-size: 13px;
-  border-radius: 12px;
+  border-radius: 999px;
 }
 
-.btn.loc .ico { width: 28px; height: 28px; }
-.btn.loc .ico svg { width: 15px; height: 15px; }
+.btn.loc .ico { width: 18px; height: 18px; background: none; color: var(--ink); }
+.btn.loc .ico svg { width: 16px; height: 16px; }
+.btn.loc .txt { line-height: 1.25; }
 
 .btn.loc .txt { align-items: center; }
-.btn.loc small { direction: rtl; text-align: center; font-size: 11px; }
+.btn.loc small { direction: rtl; text-align: center; font-size: 11px; line-height: 1.2; }
 
 .btn.outlined { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
 
