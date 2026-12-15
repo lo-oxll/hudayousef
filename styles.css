@@ -123,9 +123,7 @@ body {
 .btn .txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
 .btn small { font-weight: 400; color: var(--muted); font-size: 12px; direction: ltr; text-align: right; }
 
-.btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
-.btn.primary .ico { background: #fff; color: var(--ink); }
-.btn.primary small { color: #cfc8c2; }
+.btn.outlined { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
 
 .phone {
   display: flex;
@@ -138,6 +136,8 @@ body {
 }
 
 .phone .num {
+  color: var(--ink);
+  text-decoration: none;
   font-weight: 700;
   font-size: 16px;
   direction: ltr;
