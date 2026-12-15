@@ -128,14 +128,19 @@ body {
 .btn.loc {
   flex-direction: column;
   justify-content: center;
-  gap: 8px;
-  padding: 12px 6px;
+  gap: 6px;
+  min-height: 0;
+  padding: 8px 4px;
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
+  border-radius: 12px;
 }
 
+.btn.loc .ico { width: 28px; height: 28px; }
+.btn.loc .ico svg { width: 15px; height: 15px; }
+
 .btn.loc .txt { align-items: center; }
-.btn.loc small { direction: rtl; text-align: center; }
+.btn.loc small { direction: rtl; text-align: center; font-size: 11px; }
 
 .btn.outlined { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
 
