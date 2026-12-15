@@ -55,18 +55,18 @@ body {
   background: var(--accent);
   border: 0;
   border-radius: 2px;
-  margin: 22px auto 6px;
+  margin: 14px auto 0;
 }
 
 .section-title {
   font-size: 13px;
   font-weight: 600;
   color: var(--muted);
-  margin: 24px 0 12px;
+  margin: 14px 0 8px;
   text-align: right;
 }
 
-.links { display: flex; flex-direction: column; gap: 10px; }
+.links { display: flex; flex-direction: column; gap: 8px; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
 .btn {
@@ -194,8 +194,8 @@ body {
 }
 
 .footer {
-  margin-top: 28px;
-  padding-top: 18px;
+  margin-top: 18px;
+  padding-top: 14px;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 13px;
